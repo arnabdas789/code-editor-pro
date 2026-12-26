@@ -1,11 +1,7 @@
-# Code Editor Pro
+# code-editor-pro
 
-A browser-based HTML, CSS and JavaScript editor with live preview.
+🚀 **Live Demo:** https://arnabdas789.github.io/code-editor-pro/
 
-**Developer:** Arnab Das
+![Screenshot](https://image.thum.io/get/width/800/https://arnabdas789.github.io/code-editor-pro/)
 
-## Run locally
-Open `index.html` in your browser.
-
-## Live Demo
-https://arnabdas789.github.io/code-editor-pro/
+code-editor-pro built with HTML, CSS and JavaScript by Arnab Das.
